@@ -1,4 +1,4 @@
 Gtools包括如下功能：
 
 1. bbba[周期采集机器上redis实例的cpu load指标，存到influxdb中]
-
+https://github.com/tguangch/gtools/tree/master/cmd/redis_top_collect[aa]
