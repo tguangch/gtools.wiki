@@ -1,3 +1,10 @@
+Redis监控项：
+1. ops
+2. used mem 及usedMem/maxMem(内存使用比例)
+3. 读/写带宽(input/output)
+4. cpu load
+5. 链路状况，包括请求命令、慢查询、操作耗时(200、500、1000ms内的命令数量)
+
 Gtools包括如下功能：
 
 1. https://github.com/tguangch/gtools/tree/master/cmd/redis_top_collect[周期采集机器上redis实例的cpu load指标，存到influxdb中]
