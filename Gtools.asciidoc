@@ -1,1 +1,4 @@
-Welcome to the gtools wiki!
+Gtools包括如下功能：
+
+1. bbba[周期采集机器上redis实例的cpu load指标，存到influxdb中]
+
